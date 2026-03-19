@@ -1,0 +1,105 @@
+TASK 1: SQL Queries & CRUD Operations
+
+-- Create Database
+CREATE DATABASE student_db;
+
+-- Use Database
+USE student_db;
+
+-- Create Table
+CREATE TABLE students (
+id INT PRIMARY KEY AUTO_INCREMENT,
+name VARCHAR(50),
+age INT,
+course VARCHAR(50),
+marks INT
+);
+
+-- INSERT (Create)
+INSERT INTO students (name, age, course, marks) VALUES
+('Ravi', 21, 'Python', 85),
+('Arun', 22, 'Java', 78),
+('Priya', 20, 'SQL', 90),
+('Kumar', 23, 'C++', 70),
+('Sneha', 21, 'Python', 88);
+
+-- SELECT (Read)
+SELECT * FROM students;
+SELECT name, marks FROM students;
+
+-- UPDATE
+UPDATE students
+SET marks = 95
+WHERE name = 'Ravi';
+
+-- DELETE
+DELETE FROM students
+WHERE name = 'Kumar';
+
+-- TRUNCATE
+TRUNCATE TABLE students;
+
+TASK 2: SQL Conditions & Operators
+
+-- Equal (=)
+SELECT * FROM students WHERE course = 'Python';
+
+-- Not Equal (!=)
+SELECT * FROM students WHERE course != 'Java';
+
+-- Not Equal (<>)
+SELECT * FROM students WHERE course <> 'Java';
+
+-- Greater Than (>)
+SELECT * FROM students WHERE marks > 80;
+
+-- Less Than (<)
+SELECT * FROM students WHERE marks < 80;
+
+-- Greater Than or Equal (>=)
+SELECT * FROM students WHERE marks >= 85;
+
+-- Less Than or Equal (<=)
+SELECT * FROM students WHERE marks <= 75;
+
+-- WHERE with SELECT
+SELECT * FROM students WHERE age = 21;
+
+-- WHERE with UPDATE
+UPDATE students
+SET course = 'Full Stack'
+WHERE name = 'Arun';
+
+-- WHERE with DELETE
+DELETE FROM students
+WHERE marks < 75;
+
+EXPLANATION:
+
+CREATE DATABASE - Creates a new database.
+
+USE - Selects the database to work with.
+
+CREATE TABLE - Creates a table with columns.
+
+INSERT - Adds new records into table.
+
+SELECT - Retrieves data from table.
+
+UPDATE - Modifies existing data using condition.
+
+DELETE - Removes specific records using condition.
+
+TRUNCATE - Deletes all records from table quickly.
+
+WHERE - Used to filter records based on conditions.
+
+OPERATORS:
+= → Equal
+!= → Not Equal
+<> → Not Equal (alternative)
+
+→ Greater Than
+< → Less Than
+= → Greater Than or Equal
+<= → Less Than or Equal
